@@ -65,6 +65,19 @@ Dataset: Adidas US Sales Dataset
 
 
 ## Project Stages
+1. Design: Identify business problems, define KPIs, and plan dashboard layouts.
+
+2. Development: Clean and transform data, create DAX measures, and develop interactive Power BI reports.
+
+3. Testing: Validate calculations, check data quality, and test slicer interactions.
+
+4. Visualization: Present sales and product performance through interactive dashboards.
+
+5. Analysis: Interpret business trends and identify performance patterns.
+
+6. Recommendations: Propose data-driven opportunities for improving business performance.
+
+
 
 ## Design
 
