@@ -80,6 +80,35 @@ Dataset: Adidas US Sales Dataset
 
 
 ## Design
+## Page 1: Adidas Sales Overview
+The dashboard focuses on overall business performance using:
+
+  *KPI Cards
+  
+  *Monthly Sales Trend
+  
+  *Sales by Region
+  
+  *Sales by Retailer
+  
+  *Sales by Sales Method
+  
+  *Interactive Slicers
+
+## Page 2: Adidas Product Performance
+The dashboard focuses on product-level performance using:
+
+  *Product Performance Table
+  
+  *Total Sales by Product
+  
+  *Units Sold by Product
+  
+  *Operating Profit by Product
+  
+  *Profit Margin by Product
+  
+  *Interactive Slicers
 
 ### Dashboard Mockup
 
